@@ -22,5 +22,7 @@ keywords:
   - sports timetabling
   - ITC2021
   - large language models
-  - heuristics
+  - metaheuristics
   - constraint programming
+  - automatic heuristic design
+  - LLM coding agents
