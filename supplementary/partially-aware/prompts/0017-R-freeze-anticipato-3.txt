@@ -1,0 +1,5 @@
+1. non sono sicuro di capire a quale best ci riferiamo. Best assoluto o della competizione?
+2. ok
+3. ok
+4. ok, ti serve lscpu da cluster?
+5. migliore dei run

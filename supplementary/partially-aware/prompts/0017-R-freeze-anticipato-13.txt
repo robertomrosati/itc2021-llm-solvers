@@ -1,0 +1,112 @@
+JobID           JobName  Partition      State    Elapsed     MaxRSS                                             ------------ ---------- ---------- ---------- ---------- ----------                                             64505_0      itc-feas-+      short  COMPLETED   01:42:30
+64505_0.bat+      batch             COMPLETED   01:42:30  13398040K                                             64505_0.ext+     extern             COMPLETED   01:42:30
+64505_1      itc-feas-+      short  COMPLETED   01:31:59
+64505_1.bat+      batch             COMPLETED   01:31:59  12806376K                                             64505_1.ext+     extern             COMPLETED   01:31:59
+64505_2      itc-feas-+      short  COMPLETED   01:48:06
+64505_2.bat+      batch             COMPLETED   01:48:06  12962712K                                             64505_2.ext+     extern             COMPLETED   01:48:06
+64506_0      itc-feas-+      short  COMPLETED   01:36:56
+64506_0.bat+      batch             COMPLETED   01:36:56  12590116K                                             64506_0.ext+     extern             COMPLETED   01:36:56
+64506_1      itc-feas-+      short  COMPLETED   01:37:09
+64506_1.bat+      batch             COMPLETED   01:37:09  12224520K                                             64506_1.ext+     extern             COMPLETED   01:37:09
+64506_2      itc-feas-+      short  COMPLETED   01:49:38
+64506_2.bat+      batch             COMPLETED   01:49:38  12058360K                                             64506_2.ext+     extern             COMPLETED   01:49:38
+64518_0      itc-solve+      short  COMPLETED   02:59:27
+64518_0.bat+      batch             COMPLETED   02:59:27  53682108K                                             64518_0.ext+     extern             COMPLETED   02:59:27
+64518_1      itc-solve+      short  COMPLETED   02:59:25
+64518_1.bat+      batch             COMPLETED   02:59:25  60890000K                                             64518_1.ext+     extern             COMPLETED   02:59:25
+64518_2      itc-solve+      short  COMPLETED   02:59:25
+64518_2.bat+      batch             COMPLETED   02:59:25  59202640K                                             64518_2.ext+     extern             COMPLETED   02:59:25
+64518_3      itc-solve+      short  COMPLETED   02:59:26
+64518_3.bat+      batch             COMPLETED   02:59:26  53914812K                                             64518_3.ext+     extern             COMPLETED   02:59:26
+64518_4      itc-solve+      short  COMPLETED   02:59:27
+64518_4.bat+      batch             COMPLETED   02:59:27  52003436K                                             64518_4.ext+     extern             COMPLETED   02:59:27
+64518_5      itc-solve+      short  COMPLETED   02:59:23
+64518_5.bat+      batch             COMPLETED   02:59:23  51458084K                                             64518_5.ext+     extern             COMPLETED   02:59:23
+64529_0      itc-feas-+      short  COMPLETED   00:00:02
+64529_0.bat+      batch             COMPLETED   00:00:02      3348K                                             64529_0.ext+     extern             COMPLETED   00:00:02
+64529_1      itc-feas-+      short  COMPLETED   01:02:01
+64529_1.bat+      batch             COMPLETED   01:02:01  12879760K                                             64529_1.ext+     extern             COMPLETED   01:02:01
+64529_2      itc-feas-+      short  COMPLETED   01:08:29
+64529_2.bat+      batch             COMPLETED   01:08:29  11582164K                                             64529_2.ext+     extern             COMPLETED   01:08:29
+64532        15_auctio+       long  COMPLETED   13:51:00
+64532.batch       batch             COMPLETED   13:51:00 232643508K                                             64532.extern     extern             COMPLETED   13:51:00
+64533        15_auctio+       long  COMPLETED   07:42:43
+64533.batch       batch             COMPLETED   07:42:43 232714048K                                             64533.extern     extern             COMPLETED   07:42:43
+64534        15_auctio+       long  COMPLETED   09:43:24
+64534.batch       batch             COMPLETED   09:43:24 224347440K                                             64534.extern     extern             COMPLETED   09:43:24
+64535        15_auctio+       long  COMPLETED   17:45:36
+64535.batch       batch             COMPLETED   17:45:36 227665800K                                             64535.extern     extern             COMPLETED   17:45:36
+64536        15_auctio+       long  COMPLETED   23:24:51
+64536.batch       batch             COMPLETED   23:24:51 228743108K                                             64536.extern     extern             COMPLETED   23:24:51
+64537        15_auctio+       long  COMPLETED 1-09:13:02
+64537.batch       batch             COMPLETED 1-09:13:02 229708988K                                             64537.extern     extern             COMPLETED 1-09:13:02
+64869_0      itc-test-+      short  COMPLETED   02:59:48
+64869_0.bat+      batch             COMPLETED   02:59:48  45515412K                                             64869_0.ext+     extern             COMPLETED   02:59:48
+64869_1      itc-test-+      short  COMPLETED   02:59:48
+64869_1.bat+      batch             COMPLETED   02:59:48  52332524K                                             64869_1.ext+     extern             COMPLETED   02:59:48
+64869_2      itc-test-+      short  COMPLETED   02:59:49
+64869_2.bat+      batch             COMPLETED   02:59:49  39317792K                                             64869_2.ext+     extern             COMPLETED   02:59:49
+64869_3      itc-test-+      short  COMPLETED   02:59:51
+64869_3.bat+      batch             COMPLETED   02:59:51  44901180K                                             64869_3.ext+     extern             COMPLETED   02:59:51
+64869_4      itc-test-+      short  COMPLETED   02:59:47
+64869_4.bat+      batch             COMPLETED   02:59:47  48224680K                                             64869_4.ext+     extern             COMPLETED   02:59:47
+64869_5      itc-test-+      short  COMPLETED   02:59:45
+64869_5.bat+      batch             COMPLETED   02:59:45  54359788K                                             64869_5.ext+     extern             COMPLETED   02:59:45
+64869_6      itc-test-+      short CANCELLED+   00:33:07
+64869_6.bat+      batch             CANCELLED   00:33:08  38718756K                                             64869_6.ext+     extern             COMPLETED   00:33:09
+64869_7      itc-test-+      short CANCELLED+   00:33:05
+64869_7.bat+      batch             CANCELLED   00:33:06  42433728K                                             64869_7.ext+     extern             COMPLETED   00:33:07
+64869_8      itc-test-+      short CANCELLED+   00:33:04
+64869_8.bat+      batch             CANCELLED   00:33:05  40949928K                                             64869_8.ext+     extern             COMPLETED   00:33:06
+64869_9      itc-test-+      short CANCELLED+   00:33:04
+64869_9.bat+      batch             CANCELLED   00:33:05  40399220K                                             64869_9.ext+     extern             COMPLETED   00:33:06
+64869_10     itc-test-+      short CANCELLED+   00:33:03
+64869_10.ba+      batch             CANCELLED   00:33:04  33154492K                                             64869_10.ex+     extern             COMPLETED   00:33:05
+64870_0      itc-test-+      short CANCELLED+   00:33:01
+64870_0.bat+      batch             CANCELLED   00:33:02  43391280K                                             64870_0.ext+     extern             COMPLETED   00:33:03
+64870_[1-10] itc-test-+      short CANCELLED+   00:00:00
+64893_0      itc-itc20+     medium  COMPLETED 1-05:59:45
+64893_0.bat+      batch             COMPLETED 1-05:59:45  61393592K                                             64893_0.ext+     extern             COMPLETED 1-05:59:45
+64893_1      itc-itc20+     medium  COMPLETED 1-05:59:45
+64893_1.bat+      batch             COMPLETED 1-05:59:45  54410740K                                             64893_1.ext+     extern             COMPLETED 1-05:59:45
+64893_2      itc-itc20+     medium  COMPLETED 1-05:59:44
+64893_2.bat+      batch             COMPLETED 1-05:59:44  66413832K                                             64893_2.ext+     extern             COMPLETED 1-05:59:44
+64893_3      itc-itc20+     medium  COMPLETED 1-05:59:43
+64893_3.bat+      batch             COMPLETED 1-05:59:43  72224876K                                             64893_3.ext+     extern             COMPLETED 1-05:59:43
+64893_4      itc-itc20+     medium  COMPLETED 1-05:59:47
+64893_4.bat+      batch             COMPLETED 1-05:59:47  56540756K                                             64893_4.ext+     extern             COMPLETED 1-05:59:47
+64899_[0-2]  itc-train+      hicpu CANCELLED+   00:00:00
+64900_[0-2]  itc-train+      hicpu CANCELLED+   00:00:00
+64904_0      itc-test-+      hicpu  COMPLETED   10:58:53
+64904_0.bat+      batch             COMPLETED   10:58:53  60553436K                                             64904_0.ext+     extern             COMPLETED   10:58:53
+64904_1      itc-test-+      hicpu  COMPLETED   10:58:54
+64904_1.bat+      batch             COMPLETED   10:58:54  56820648K                                             64904_1.ext+     extern             COMPLETED   10:58:54
+64904_2      itc-test-+      hicpu  COMPLETED   10:58:55
+64904_2.bat+      batch             COMPLETED   10:58:55  59533580K                                             64904_2.ext+     extern             COMPLETED   10:58:55
+64905_0      itc-test-+      hicpu  COMPLETED   10:58:55
+64905_0.bat+      batch             COMPLETED   10:58:55  59537924K                                             64905_0.ext+     extern             COMPLETED   10:58:55
+64905_1      itc-test-+      hicpu  COMPLETED   10:58:54
+64905_1.bat+      batch             COMPLETED   10:58:54  59046404K                                             64905_1.ext+     extern             COMPLETED   10:58:54
+64905_2      itc-test-+      hicpu  COMPLETED   10:58:55
+64905_2.bat+      batch             COMPLETED   10:58:55  55992248K                                             64905_2.ext+     extern             COMPLETED   10:58:55
+64909_0      itc-train+     medium  COMPLETED 1-01:57:21
+64909_0.bat+      batch             COMPLETED 1-01:57:21  66748748K                                             64909_0.ext+     extern             COMPLETED 1-01:57:21
+64909_1      itc-train+     medium    RUNNING   20:35:54
+64909_1.bat+      batch               RUNNING   20:35:54
+64909_1.ext+     extern               RUNNING   20:35:54
+64909_2      itc-train+     medium    RUNNING   16:41:48
+64909_2.bat+      batch               RUNNING   16:41:48
+64909_2.ext+     extern               RUNNING   16:41:48
+64909_3      itc-train+     medium    RUNNING   16:41:47
+64909_3.bat+      batch               RUNNING   16:41:47
+64909_3.ext+     extern               RUNNING   16:41:47
+64909_4      itc-train+     medium    RUNNING   16:41:46
+64909_4.bat+      batch               RUNNING   16:41:46
+64909_4.ext+     extern               RUNNING   16:41:46
+64909_5      itc-train+     medium    RUNNING   16:41:46
+64909_5.bat+      batch               RUNNING   16:41:46
+64909_5.ext+     extern               RUNNING   16:41:46
+64911_0      itc-train+     medium    RUNNING   16:41:44
+64911_0.bat+      batch               RUNNING   16:41:44
+64911_0.ext+     extern               RUNNING   16:41:44
+64911_[1-5]  itc-train+     medium    PENDING   00:00:00

@@ -1,0 +1,1 @@
+serve che ti spiego come funziona il cluster così mi dai gli script da lanciare?

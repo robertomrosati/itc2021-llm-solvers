@@ -1,0 +1,20 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA3          Team   4 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 30, 31, 32, 33
+       CA3          Team  16 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 0, 1, 2, 3
+       CA3          Team   4 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 0, 1, 2, 3
+       CA3          Team  14 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 30, 31, 32, 33
+       BR2          Total number of breaks in is 42. Must be smaller than 16.         0       260
+       GA1          Total of 0 scheduled games from {(11,9), (15,3), (17,4)}. Allowed range [2,3].         0         2
+Time slots: 11, 13, 26
+       GA1          Total of 0 scheduled games from {(5,4), (7,16)}. Allowed range [1,2].         0         1
+Time slots: 19
+       -------------------------------------------------------------------
+       Objective:             0                   283             
+       -------------------------------------------------------------------

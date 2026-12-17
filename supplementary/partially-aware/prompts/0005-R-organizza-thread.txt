@@ -1,0 +1,1 @@
+ok, allora intanto organizza i thread con compiti specifici, Poi concordiamo sul piano e procedi in autonomia. Per ora va bene se procedi tu senza test sistematici, poi appena ho tempo (diciamo tra qualche giorno) posso lanciare io i test sul cluster

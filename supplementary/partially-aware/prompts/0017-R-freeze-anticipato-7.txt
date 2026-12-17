@@ -1,0 +1,1 @@
+allora possiamo fare 10 ripetizioni anche per quella? vorrei poter fare un unica tabella finale. Anzi, sarebbe meglio fare un test a parte con 5 ripetizioni per ogni istanza, come Rosati (solver Udine) in Van Bulck et al. solo che loro erano iteration-based quindi un run su singola istanza poteva durare 10-15 ore

@@ -1,0 +1,222 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA1          Team   1 (Team 1) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 8, 21, 30
+       CA1          Team  17 (Team 17) has   4  H-games in S. Allowed range is [0,2].         0         2
+                    Slots: 5, 16, 23, 31, 32, 37
+       CA1          Team  10 (Team 10) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 10, 18, 21, 29
+       CA1          Team   8 (Team 8) has   1  A-games in S. Allowed range is [0,0].         0         1
+                    Slots: 31
+       CA1          Team   9 (Team 9) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 19
+       CA1          Team  14 (Team 14) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 8, 17, 20, 23, 34
+       CA1          Team  16 (Team 16) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 17, 25, 33, 34
+       CA1          Team   4 (Team 4) has   4  A-games in S. Allowed range is [0,2].         0         2
+                    Slots: 13, 19, 20, 23, 32, 36
+       CA1          Team  16 (Team 16) has   1  A-games in S. Allowed range is [0,0].         0         1
+                    Slots: 4
+       CA1          Team   8 (Team 8) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 0, 26, 32, 36
+       CA1          Team   6 (Team 6) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 3, 5, 18, 20, 22
+       CA1          Team   3 (Team 3) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 3, 4, 9, 22
+       CA1          Team   3 (Team 3) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 3, 15, 18, 29, 30
+       CA1          Team   3 (Team 3) has   5  H-games in S. Allowed range is [0,2].         0         3
+                    Slots: 10, 13, 17, 22, 24, 30
+       CA1          Team  19 (Team 19) has   5  H-games in S. Allowed range is [0,2].         0         3
+                    Slots: 15, 17, 23, 32, 33, 37
+       CA1          Team   4 (Team 4) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 0, 26, 27, 31
+       CA2          Team   8 (Team 8) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 0, 1, 2, 4, 6, 7, 11
+                    Slots: 3, 6, 7, 16, 20, 24, 31
+       CA2          Team  15 (Team 15) has   3 HA-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 6, 8, 14, 16, 17, 18, 19
+                    Slots: 14, 18, 19, 20, 22, 28, 31, 37
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,1].         0        10
+                    Teams1: 8, 10, 11, 14, 15
+                    Teams2: 8, 10, 11, 14, 15
+                    Slots: 7, 13, 18, 22, 35
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 2, 8, 9, 13, 16, 19
+                    Teams2: 2, 8, 9, 13, 16, 19
+                    Slots: 3, 5, 13, 14, 15, 26
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 0, 1, 4, 8, 11, 13
+                    Teams2: 0, 1, 4, 8, 11, 13
+                    Slots: 6, 10, 28, 30, 32, 33
+       CA4          There are 2 teams playing H in slot 20. Allowed range is [0,1].         0         5
+                    Teams1: 16, 17
+                    Teams2: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,1].         0        10
+                    Teams1: 0, 3, 5, 10, 12
+                    Teams2: 0, 3, 5, 10, 12
+                    Slots: 2, 11, 14, 27, 36
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 0, 3, 6, 7, 16
+                    Teams2: 0, 3, 6, 7, 16
+                    Slots: 2, 3, 16, 32, 36
+       CA4          There are 2 teams playing H in slot 14. Allowed range is [0,1].         0         5
+                    Teams1: 4, 15
+                    Teams2: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,1].         0        10
+                    Teams1: 4, 5, 6, 9, 14
+                    Teams2: 4, 5, 6, 9, 14
+                    Slots: 7, 8, 10, 30, 31
+       CA4          There are 2 teams playing H in slot 31. Allowed range is [0,1].         0         5
+                    Teams1: 1, 12
+                    Teams2: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 1, 6, 8, 9, 14, 18
+                    Teams2: 1, 6, 8, 9, 14, 18
+                    Slots: 1, 9, 11, 17, 18, 26
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 4, 5, 11, 12, 19
+                    Teams2: 4, 5, 11, 12, 19
+                    Slots: 3, 13, 24, 29, 32
+       CA4          There are 2 teams playing H in slot 34. Allowed range is [0,1].         0         5
+                    Teams1: 6, 7
+                    Teams2: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,1].         0        10
+                    Teams1: 0, 10, 12, 13
+                    Teams2: 0, 10, 12, 13
+                    Slots: 1, 26, 33, 36
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 3, 7, 8, 14, 17
+                    Teams2: 3, 7, 8, 14, 17
+                    Slots: 2, 6, 8, 16, 24
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 3, 7, 8, 12, 14
+                    Teams2: 3, 7, 8, 12, 14
+                    Slots: 2, 8, 9, 10, 30
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 4, 5, 11, 12, 16
+                    Teams2: 4, 5, 11, 12, 16
+                    Slots: 0, 6, 10, 16, 35
+       CA4          There are 6 teams playing H in given slots. Allowed range is [0,2].         0        20
+                    Teams1: 0, 3, 13, 16, 18, 19
+                    Teams2: 0, 3, 13, 16, 18, 19
+                    Slots: 4, 5, 11, 29, 30, 36
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,1].         0        15
+                    Teams1: 4, 12, 13, 16, 19
+                    Teams2: 4, 12, 13, 16, 19
+                    Slots: 2, 16, 18, 20, 30
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,1].         0        10
+                    Teams1: 0, 4, 9, 17, 18
+                    Teams2: 0, 4, 9, 17, 18
+                    Slots: 2, 23, 33, 36, 37
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 3, 4, 8, 16
+                    Teams2: 3, 4, 8, 16
+                    Slots: 5, 6, 23, 34
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 8, 9, 14, 16, 19
+                    Teams2: 8, 9, 14, 16, 19
+                    Slots: 2, 20, 25, 29, 34
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 4, 13, 14, 19
+                    Teams2: 4, 13, 14, 19
+                    Slots: 2, 16, 19, 20
+       CA4          There are 5 teams playing H in given slots. Allowed range is [0,2].         0        15
+                    Teams1: 3, 4, 7, 14, 15, 17
+                    Teams2: 3, 4, 7, 14, 15, 17
+                    Slots: 11, 12, 28, 29, 36, 37
+       CA4          There are 7 teams playing H in given slots. Allowed range is [0,2].         0        25
+                    Teams1: 5, 6, 9, 12, 16, 18
+                    Teams2: 5, 6, 9, 12, 16, 18
+                    Slots: 7, 9, 10, 27, 30, 32
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,1].         0        10
+                    Teams1: 7, 8, 10, 19
+                    Teams2: 7, 8, 10, 19
+                    Slots: 4, 16, 17, 21
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 6, 7, 8, 10, 14, 18
+                    Teams2: 6, 7, 8, 10, 14, 18
+                    Slots: 6, 11, 13, 15, 21, 31
+       CA4          There are 5 teams playing H in given slots. Allowed range is [0,2].         0        15
+                    Teams1: 1, 3, 10, 12, 17, 18
+                    Teams2: 1, 3, 10, 12, 17, 18
+                    Slots: 0, 8, 18, 22, 23, 29
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,2].         0         5
+                    Teams1: 9, 11, 12, 13, 15, 16
+                    Teams2: 9, 11, 12, 13, 15, 16
+                    Slots: 4, 21, 25, 27, 33, 37
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 4, 5, 6, 7, 10, 17
+                    Teams2: 4, 5, 6, 7, 10, 17
+                    Slots: 5, 11, 12, 20, 21, 28
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 0, 7, 14, 17
+                    Teams2: 0, 7, 14, 17
+                    Slots: 4, 9, 25, 36
+       CA4          There are 5 teams playing H in given slots. Allowed range is [0,2].         0        15
+                    Teams1: 4, 5, 11, 12, 13, 17
+                    Teams2: 4, 5, 11, 12, 13, 17
+                    Slots: 9, 11, 24, 29, 35, 36
+       CA4          There are 5 teams playing H in given slots. Allowed range is [0,2].         0        15
+                    Teams1: 1, 2, 4, 6, 9, 16
+                    Teams2: 1, 2, 4, 6, 9, 16
+                    Slots: 0, 1, 14, 17, 20, 31
+       CA4          There are 2 teams playing H in slot 31. Allowed range is [0,1].         0         5
+                    Teams1: 0, 15
+                    Teams2: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 2, 6, 8, 14, 18, 19
+                    Teams2: 2, 6, 8, 14, 18, 19
+                    Slots: 6, 8, 15, 21, 30, 31
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 3, 4, 5, 14, 17
+                    Teams2: 3, 4, 5, 14, 17
+                    Slots: 4, 20, 24, 25, 28
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 0, 1, 12, 16, 19
+                    Teams2: 0, 1, 12, 16, 19
+                    Slots: 2, 23, 26, 29, 35
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 2, 4, 5, 11, 16, 19
+                    Teams2: 2, 4, 5, 11, 16, 19
+                    Slots: 5, 11, 12, 15, 25, 31
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,1].         0        10
+                    Teams1: 1, 5, 13, 15, 17
+                    Teams2: 1, 5, 13, 15, 17
+                    Slots: 2, 16, 18, 24, 32
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,1].         0        10
+                    Teams1: 4, 5, 17, 18
+                    Teams2: 4, 5, 17, 18
+                    Slots: 11, 16, 19, 32
+       BR2          Total number of breaks in is 162. Must be smaller than 18.         0      1440
+       GA1          Total of 0 scheduled games from {(5,19), (9,15), (9,16)}. Allowed range [2,3].         0         2
+Time slots: 9
+       GA1          Total of 0 scheduled games from {(2,6)}. Allowed range [1,1].         0         1
+Time slots: 37
+       GA1          Total of 0 scheduled games from {(1,3)}. Allowed range [1,1].         0         1
+Time slots: 0, 12, 30, 33
+       SE1          Team 1 and team 18 meet each other in slot 26 and 35. Min distance is 10         0        20
+       SE1          Team 2 and team 9 meet each other in slot 8 and 17. Min distance is 10         0        40
+       SE1          Team 2 and team 12 meet each other in slot 16 and 23. Min distance is 10         0        80
+       SE1          Team 2 and team 17 meet each other in slot 1 and 11. Min distance is 10         0        90
+       SE1          Team 2 and team 18 meet each other in slot 9 and 19. Min distance is 10         0       100
+       SE1          Team 3 and team 7 meet each other in slot 10 and 19. Min distance is 10         0       120
+       SE1          Team 3 and team 10 meet each other in slot 23 and 33. Min distance is 10         0       130
+       SE1          Team 4 and team 6 meet each other in slot 19 and 29. Min distance is 10         0       140
+       SE1          Team 4 and team 14 meet each other in slot 11 and 21. Min distance is 10         0       150
+       SE1          Team 4 and team 18 meet each other in slot 4 and 14. Min distance is 10         0       160
+       SE1          Team 5 and team 7 meet each other in slot 17 and 26. Min distance is 10         0       180
+       SE1          Team 5 and team 9 meet each other in slot 3 and 10. Min distance is 10         0       220
+       SE1          Team 5 and team 13 meet each other in slot 15 and 25. Min distance is 10         0       230
+       SE1          Team 6 and team 12 meet each other in slot 4 and 10. Min distance is 10         0       280
+       SE1          Team 9 and team 15 meet each other in slot 18 and 28. Min distance is 10         0       290
+       SE1          Team 10 and team 11 meet each other in slot 1 and 11. Min distance is 10         0       300
+       SE1          Team 11 and team 13 meet each other in slot 16 and 26. Min distance is 10         0       310
+       SE1          Team 12 and team 17 meet each other in slot 24 and 34. Min distance is 10         0       320
+       SE1          Team 15 and team 19 meet each other in slot 15 and 24. Min distance is 10         0       340
+       -------------------------------------------------------------------
+       Objective:             0                   2174            
+       -------------------------------------------------------------------

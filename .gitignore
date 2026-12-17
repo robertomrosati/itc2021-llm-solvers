@@ -1,0 +1,6 @@
+# RobinX validator built by scripts/build_robinx.sh
+/validator/
+# solver builds
+/solvers/*/solver/build/
+__pycache__/
+*.pyc

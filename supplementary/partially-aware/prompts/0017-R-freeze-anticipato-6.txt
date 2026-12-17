@@ -1,0 +1,1 @@
+ma poi vorrei mettere *anche* il confronto su tutte le istanze, purtroppo non ci sono istanze di test oltre alle 45 + 518

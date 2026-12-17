@@ -1,0 +1,7 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       -------------------------------------------------------------------
+       Objective:             0                   0               
+       -------------------------------------------------------------------

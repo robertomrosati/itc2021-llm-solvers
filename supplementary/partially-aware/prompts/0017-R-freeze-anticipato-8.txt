@@ -1,0 +1,1 @@
+Allora va bene quello, in più vorrei fare dei run lunghi, 36.000 secondi per run su istanza (10 h per run), e 5 ripetizioni per istanza, quindi 5 x n°istanza ° 10h.

@@ -1,0 +1,1 @@
+puoi fare una cartella experiments in cui metti sia gli script per lanciare (experiments/scripts) sia i risultati (experiment/results). Soluzioni validate nel formato RobinX vanno in solution/

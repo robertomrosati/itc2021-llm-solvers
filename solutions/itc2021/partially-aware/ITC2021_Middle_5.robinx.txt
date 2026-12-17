@@ -1,0 +1,130 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA1          Team   7 (Team 7) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 1, 3, 4, 12, 27
+       CA1          Team   2 (Team 2) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 7
+       CA1          Team  12 (Team 12) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 10, 11, 17, 31, 32
+       CA1          Team  11 (Team 11) has   1  A-games in S. Allowed range is [0,0].         0         1
+                    Slots: 33
+       CA1          Team   6 (Team 6) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 1, 3, 10, 19, 26
+       CA1          Team  10 (Team 10) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 12
+       CA1          Team   8 (Team 8) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 17, 19, 20
+       CA1          Team  17 (Team 17) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 4
+       CA1          Team  16 (Team 16) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 2, 3, 14, 16
+       CA1          Team  10 (Team 10) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 14, 17, 21, 23, 32
+       CA1          Team   2 (Team 2) has   4  H-games in S. Allowed range is [0,1].         0         3
+                    Slots: 2, 10, 14, 24, 33
+       CA1          Team   5 (Team 5) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 0, 4, 13, 25
+       CA1          Team   6 (Team 6) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 6, 7, 8, 11, 26
+       CA1          Team   1 (Team 1) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 5, 7, 21, 28
+       BR2          Total number of breaks in is 54. Must be smaller than 16.         0       380
+       GA1          Total of 0 scheduled games from {(10,11)}. Allowed range [1,1].         0         1
+Time slots: 4, 8, 12, 33
+       GA1          Total of 0 scheduled games from {(0,4)}. Allowed range [1,1].         0         1
+Time slots: 18
+       GA1          Total of 0 scheduled games from {(0,15)}. Allowed range [1,1].         0         1
+Time slots: 10
+       GA1          Total of 0 scheduled games from {(1,5), (13,2)}. Allowed range [1,2].         0         1
+Time slots: 1
+       GA1          Total of 0 scheduled games from {(2,3)}. Allowed range [1,1].         0         1
+Time slots: 27
+       GA1          Total of 0 scheduled games from {(15,11)}. Allowed range [1,1].         0         1
+Time slots: 18, 22, 24, 29
+       GA1          Total of 0 scheduled games from {(16,6)}. Allowed range [1,1].         0         1
+Time slots: 2
+       GA1          Total of 0 scheduled games from {(5,17)}. Allowed range [1,1].         0         1
+Time slots: 25
+       GA1          Total of 0 scheduled games from {(6,4)}. Allowed range [1,1].         0         1
+Time slots: 12
+       GA1          Total of 0 scheduled games from {(5,11)}. Allowed range [1,1].         0         1
+Time slots: 15, 26
+       GA1          Total of 0 scheduled games from {(4,3)}. Allowed range [1,1].         0         1
+Time slots: 4
+       GA1          Total of 0 scheduled games from {(14,17)}. Allowed range [1,1].         0         1
+Time slots: 0, 6, 8
+       GA1          Total of 0 scheduled games from {(15,7)}. Allowed range [1,1].         0         1
+Time slots: 1, 10, 17, 25
+       GA1          Total of 0 scheduled games from {(11,8)}. Allowed range [1,1].         0         1
+Time slots: 11, 20, 28
+       GA1          Total of 0 scheduled games from {(15,4)}. Allowed range [1,1].         0         1
+Time slots: 0
+       GA1          Total of 0 scheduled games from {(6,7)}. Allowed range [1,1].         0         1
+Time slots: 16, 23
+       GA1          Total of 0 scheduled games from {(5,8), (9,14), (14,15)}. Allowed range [2,3].         0         2
+Time slots: 27
+       GA1          Total of 0 scheduled games from {(7,12)}. Allowed range [1,1].         0         1
+Time slots: 24
+       GA1          Total of 0 scheduled games from {(1,10)}. Allowed range [1,1].         0         1
+Time slots: 3, 7
+       GA1          Total of 0 scheduled games from {(11,10)}. Allowed range [1,1].         0         1
+Time slots: 0, 7
+       GA1          Total of 0 scheduled games from {(15,16)}. Allowed range [1,1].         0         1
+Time slots: 26
+       GA1          Total of 0 scheduled games from {(13,3)}. Allowed range [1,1].         0         1
+Time slots: 4, 6
+       GA1          Total of 0 scheduled games from {(9,2), (9,7), (16,5), (17,11)}. Allowed range [2,4].         0         2
+Time slots: 12, 23
+       GA1          Total of 0 scheduled games from {(3,10), (5,17), (9,4), (16,13)}. Allowed range [2,4].         0         2
+Time slots: 19
+       GA1          Total of 0 scheduled games from {(9,13)}. Allowed range [1,1].         0         1
+Time slots: 7, 13
+       GA1          Total of 0 scheduled games from {(3,17)}. Allowed range [1,1].         0         1
+Time slots: 3
+       GA1          Total of 0 scheduled games from {(0,11), (8,17)}. Allowed range [1,2].         0         1
+Time slots: 19
+       GA1          Total of 0 scheduled games from {(0,2)}. Allowed range [1,1].         0         1
+Time slots: 29
+       GA1          Total of 0 scheduled games from {(11,3)}. Allowed range [1,1].         0         1
+Time slots: 7
+       GA1          Total of 0 scheduled games from {(3,9)}. Allowed range [1,1].         0         1
+Time slots: 10
+       GA1          Total of 0 scheduled games from {(8,11)}. Allowed range [1,1].         0         1
+Time slots: 29
+       GA1          Total of 1 scheduled games from {(3,17)}. Allowed range [0,0].         0         1
+Time slots: 24, 28
+       GA1          Total of 0 scheduled games from {(15,1)}. Allowed range [1,1].         0         1
+Time slots: 1, 5
+       GA1          Total of 1 scheduled games from {(5,12), (7,4), (10,14)}. Allowed range [2,3].         0         1
+Time slots: 13, 14
+       GA1          Total of 0 scheduled games from {(7,1), (8,9)}. Allowed range [1,2].         0         1
+Time slots: 11
+       GA1          Total of 0 scheduled games from {(9,17), (10,6), (10,15), (12,4)}. Allowed range [2,4].         0         2
+Time slots: 10
+       GA1          Total of 0 scheduled games from {(2,1)}. Allowed range [1,1].         0         1
+Time slots: 27
+       GA1          Total of 0 scheduled games from {(0,6)}. Allowed range [1,1].         0         1
+Time slots: 9
+       GA1          Total of 0 scheduled games from {(12,3)}. Allowed range [1,1].         0         1
+Time slots: 0, 17, 22, 30
+       GA1          Total of 0 scheduled games from {(9,0), (13,1)}. Allowed range [1,2].         0         1
+Time slots: 2, 5, 15, 22
+       GA1          Total of 0 scheduled games from {(5,7), (7,4), (17,9)}. Allowed range [2,3].         0         2
+Time slots: 5, 6
+       GA1          Total of 0 scheduled games from {(2,11)}. Allowed range [1,1].         0         1
+Time slots: 18
+       GA1          Total of 0 scheduled games from {(1,9), (11,17), (13,10)}. Allowed range [2,3].         0         2
+Time slots: 12
+       GA1          Total of 0 scheduled games from {(2,13)}. Allowed range [1,1].         0         1
+Time slots: 27
+       GA1          Total of 0 scheduled games from {(7,14)}. Allowed range [1,1].         0         1
+Time slots: 15
+       GA1          Total of 0 scheduled games from {(2,1)}. Allowed range [1,1].         0         1
+Time slots: 10
+       GA1          Total of 0 scheduled games from {(13,17), (16,14)}. Allowed range [1,2].         0         1
+Time slots: 13
+       -------------------------------------------------------------------
+       Objective:             0                   450             
+       -------------------------------------------------------------------

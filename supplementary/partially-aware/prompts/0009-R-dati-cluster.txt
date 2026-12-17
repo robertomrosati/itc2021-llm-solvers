@@ -1,0 +1,1 @@
+La partizione slurm da 24 ore si chiama short.  L'account slarm è uguale al mio nome utente, cioè puoi usare $USER e sì, vedono la home.

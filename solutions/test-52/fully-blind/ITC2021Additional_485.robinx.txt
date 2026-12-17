@@ -1,0 +1,30 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       BR2          Total number of breaks in is 38. Must be smaller than 18.         0       200
+       GA1          Total of 0 scheduled games from {(14,1), (18,19)}. Allowed range [1,2].         0         1
+Time slots: 33
+       GA1          Total of 0 scheduled games from {(6,9)}. Allowed range [1,1].         0         1
+Time slots: 29
+       GA1          Total of 0 scheduled games from {(12,3)}. Allowed range [1,1].         0         1
+Time slots: 18
+       GA1          Total of 0 scheduled games from {(19,16)}. Allowed range [1,1].         0         1
+Time slots: 7, 37
+       GA1          Total of 0 scheduled games from {(1,10), (2,7), (4,6), (7,17)}. Allowed range [2,4].         0         2
+Time slots: 23
+       GA1          Total of 0 scheduled games from {(3,0)}. Allowed range [1,1].         0         1
+Time slots: 32
+       GA1          Total of 0 scheduled games from {(0,19)}. Allowed range [1,1].         0         1
+Time slots: 21
+       GA1          Total of 0 scheduled games from {(2,17)}. Allowed range [1,1].         0         1
+Time slots: 21
+       GA1          Total of 1 scheduled games from {(0,19), (10,16), (14,9), (18,12)}. Allowed range [2,4].         0         1
+Time slots: 4
+       GA1          Total of 0 scheduled games from {(1,8)}. Allowed range [1,1].         0         1
+Time slots: 3
+       GA1          Total of 0 scheduled games from {(1,10)}. Allowed range [1,1].         0         1
+Time slots: 1, 11, 16, 35
+       -------------------------------------------------------------------
+       Objective:             0                   212             
+       -------------------------------------------------------------------

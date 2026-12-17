@@ -1,0 +1,9 @@
+Risposte:
+
+Slurm;
+
+fino a un centinaio di core per nodo (Credo 100) su batch corti (24h), massimo parallelismo 10 su batch medi (7 gg) o lunghi (31gg).;
+
+C++ è nativo (forse non 20), per python si usa conda e/o .venv; per OR-tools non ho idea
+
+Usare il validatore (che è pubblico) è ok, è dalla competizione

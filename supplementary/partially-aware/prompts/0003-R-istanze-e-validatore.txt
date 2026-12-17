@@ -1,0 +1,1 @@
+Ho appena aggiunto le istanze al repo, sono dentro instances. divise in itc2021 (45), additional (518), test (piccole di test) e reduced (create da me). Ho anche aggiunto il validatore in tools

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: >-
+  If you use these solvers, solutions or materials, please cite the preprint that describes
+  them (the reference will be added when it appears) and this repository.
+title: "itc2021-llm-solvers: two ITC2021 sports timetabling solvers written by an LLM agent"
+abstract: >-
+  Code of two solvers for the International Timetabling Competition 2021 (ITC2021, sports
+  timetabling, RobinX format), designed, written and tested by an LLM coding agent with minimal
+  human supervision under two protocols (fully blind and partially aware), with the best solution
+  that each solver found on the instances of the paper, the validator outputs, and the rules and
+  prompts of the two experiments.
+type: software
+version: "1.0"
+doi: 10.5281/zenodo.25310698
+authors:
+  - family-names: Rosati
+    given-names: Roberto Maria
+    orcid: "https://orcid.org/0000-0001-9560-6301"
+repository-code: "https://github.com/robertomrosati/itc2021-llm-solvers"
+license: MIT
+keywords:
+  - sports timetabling
+  - ITC2021
+  - large language models
+  - heuristics
+  - constraint programming

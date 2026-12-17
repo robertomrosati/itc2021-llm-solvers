@@ -1,0 +1,1 @@
+ho fatto per sbaglio "bash experiments/scripts/push_results.sh smoke" subito, mentre il job è in esecuzione

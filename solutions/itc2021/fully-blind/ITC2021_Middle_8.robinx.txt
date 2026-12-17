@@ -1,0 +1,79 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA3          Team  12 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 18, 19, 20, 21
+       CA3          Team  17 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 30, 31, 32, 33
+       CA3          Team  13 has   3  A-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 6, 7, 8, 9
+       CA3          Team   6 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 18, 19, 20, 21
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 20, 21, 22, 23
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 23, 24, 25, 26
+       CA3          Team  12 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 19, 20, 21, 22
+       CA3          Team  12 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 9, 10, 11, 12
+       CA3          Team  12 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 10, 11, 12, 13
+       CA3          Team   4 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 13, 14, 15, 16
+       CA3          Team  15 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 4, 5, 6, 7
+       CA3          Team  14 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 15, 16, 17, 18
+       CA3          Team  17 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 0, 1, 2, 3
+       CA3          Team   9 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 14, 15, 16, 17
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 0, 4, 8, 9, 15
+                    Teams2: 0, 4, 8, 9, 15
+                    Slots: 8, 14, 17, 30, 31
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,2].         0         5
+                    Teams1: 1, 2, 5, 10, 15, 17
+                    Teams2: 1, 2, 5, 10, 15, 17
+                    Slots: 0, 7, 15, 22, 23, 30
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,2].         0         5
+                    Teams1: 1, 3, 5, 7, 9, 11
+                    Teams2: 1, 3, 5, 7, 9, 11
+                    Slots: 7, 8, 16, 23, 24, 26
+       GA1          Total of 0 scheduled games from {(1,5)}. Allowed range [1,1].         0         1
+Time slots: 26
+       GA1          Total of 0 scheduled games from {(2,13), (13,3), (16,9), (17,16)}. Allowed range [2,4].         0         2
+Time slots: 18
+       GA1          Total of 0 scheduled games from {(2,16)}. Allowed range [1,1].         0         1
+Time slots: 14
+       GA1          Total of 1 scheduled games from {(1,12), (3,8), (11,1), (16,5)}. Allowed range [2,4].         0         1
+Time slots: 18
+       GA1          Total of 0 scheduled games from {(6,14)}. Allowed range [1,1].         0         1
+Time slots: 8
+       GA1          Total of 0 scheduled games from {(1,14)}. Allowed range [1,1].         0         1
+Time slots: 0, 12, 14
+       GA1          Total of 0 scheduled games from {(0,5)}. Allowed range [1,1].         0         1
+Time slots: 7, 8, 22
+       GA1          Total of 0 scheduled games from {(1,5)}. Allowed range [1,1].         0         1
+Time slots: 33
+       GA1          Total of 0 scheduled games from {(16,8)}. Allowed range [1,1].         0         1
+Time slots: 6, 13, 17, 19
+       GA1          Total of 0 scheduled games from {(5,13)}. Allowed range [1,1].         0         1
+Time slots: 24
+       GA1          Total of 0 scheduled games from {(12,0)}. Allowed range [1,1].         0         1
+Time slots: 25
+       GA1          Total of 0 scheduled games from {(4,15), (10,17)}. Allowed range [1,2].         0         1
+Time slots: 9, 12
+       GA1          Total of 0 scheduled games from {(9,2)}. Allowed range [1,1].         0         1
+Time slots: 3
+       GA1          Total of 0 scheduled games from {(3,10), (14,5)}. Allowed range [1,2].         0         1
+Time slots: 1, 18, 27
+       GA1          Total of 1 scheduled games from {(13,1)}. Allowed range [0,0].         0         1
+Time slots: 25
+       GA1          Total of 0 scheduled games from {(5,9)}. Allowed range [1,1].         0         1
+Time slots: 17
+       -------------------------------------------------------------------
+       Objective:             0                   102             
+       -------------------------------------------------------------------

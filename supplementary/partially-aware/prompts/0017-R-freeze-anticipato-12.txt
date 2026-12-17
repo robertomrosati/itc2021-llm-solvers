@@ -1,0 +1,1 @@
+ma chi ha scelto queste "97 istanze di test"? Immagino che il training sia già fatto, ma avrebbe senso che quelle di test fossero le 45 della competizione, o comunque che le 97 di test includiano le 45 di ITC2021

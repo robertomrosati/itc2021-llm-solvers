@@ -1,0 +1,4 @@
+# Python environment of the CP-SAT steps in the runs of the paper (Python 3.8).
+# OR-Tools 8.2.8710 was no longer on PyPI on 2 December 2026; see README.md.
+ortools==8.2.8710
+protobuf==3.14.0

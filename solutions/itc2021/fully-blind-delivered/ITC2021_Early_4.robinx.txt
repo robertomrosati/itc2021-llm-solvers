@@ -1,0 +1,285 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA1          Team  13 (Team 13) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 2, 15, 18, 19
+       CA1          Team   6 (Team 6) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 9, 11, 15, 31
+       CA1          Team   6 (Team 6) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 1, 11
+       CA1          Team   3 (Team 3) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 3, 12, 22
+       CA1          Team   6 (Team 6) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 7
+       CA1          Team  16 (Team 16) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 0, 14, 18, 29
+       CA1          Team   4 (Team 4) has   3  A-games in S. Allowed range is [0,2].         0         1
+                    Slots: 2, 12, 20, 21, 26, 30
+       CA1          Team  10 (Team 10) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 2, 33
+       CA1          Team   7 (Team 7) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 33
+       CA1          Team  12 (Team 12) has   3  A-games in S. Allowed range is [0,2].         0         1
+                    Slots: 4, 11, 16, 17, 20, 23
+       CA1          Team  10 (Team 10) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 4, 7, 14, 21, 25
+       CA1          Team   1 (Team 1) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 19, 21, 28, 32
+       CA1          Team   1 (Team 1) has   3  A-games in S. Allowed range is [0,2].         0         1
+                    Slots: 21, 22, 23, 28, 29, 33
+       CA1          Team   5 (Team 5) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 4, 12, 19
+       CA1          Team   4 (Team 4) has   3  H-games in S. Allowed range is [0,2].         0         1
+                    Slots: 1, 13, 14, 15, 21, 33
+       CA1          Team  12 (Team 12) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 27, 31
+       CA1          Team  13 (Team 13) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 0, 5, 16, 29
+       CA1          Team   1 (Team 1) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 5, 6, 16
+       CA2          Team   0 (Team 0) has   4 HA-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 1, 2, 3, 5, 8, 14, 16, 17
+                    Slots: 0, 6, 8, 11, 19, 21, 28, 29
+       CA2          Team  13 (Team 13) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 2, 4, 6, 10, 11, 12, 14
+                    Slots: 6, 8, 10, 16, 21, 22, 33
+       CA2          Team  12 (Team 12) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 2, 9, 13, 14, 16, 17
+                    Slots: 2, 3, 11, 15, 23, 27
+       CA2          Team  15 (Team 15) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 2, 7, 8, 9, 11, 13, 16
+                    Slots: 0, 8, 13, 14, 18, 20, 28
+       CA2          Team   5 (Team 5) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 1, 2, 3, 6, 11, 15
+                    Slots: 3, 7, 8, 10, 14, 19, 33
+       CA2          Team  11 (Team 11) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 7, 8, 9, 10, 12, 17
+                    Slots: 1, 15, 17, 26, 30, 32
+       CA2          Team   6 (Team 6) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 4, 9, 12, 14, 16, 17
+                    Slots: 14, 15, 18, 21, 24, 27
+       CA2          Team   8 (Team 8) has   5 HA-games against teams in T2. Allowed range is [0,1].         0        20
+                    T2: 0, 1, 2, 7, 10, 12, 16
+                    Slots: 5, 7, 10, 13, 23, 25, 31
+       CA2          Team   3 (Team 3) has   4 HA-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 1, 2, 4, 6, 10, 13, 15, 16
+                    Slots: 3, 11, 17, 20, 23, 26, 30, 33
+       CA2          Team   9 (Team 9) has   5 HA-games against teams in T2. Allowed range is [0,2].         0        15
+                    T2: 1, 3, 7, 8, 10, 11, 13, 16
+                    Slots: 4, 12, 13, 19, 21, 22, 26, 30
+       CA2          Team   1 (Team 1) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 4, 6, 8, 16, 17
+                    Slots: 2, 5, 7, 18, 23, 24
+       CA2          Team  15 (Team 15) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 0, 4, 9, 10, 13, 16, 17
+                    Slots: 2, 9, 10, 11, 15, 28, 31
+       CA2          Team   4 (Team 4) has   4 HA-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 0, 1, 3, 5, 7, 9, 10, 14
+                    Slots: 1, 7, 10, 13, 17, 27, 29, 31
+       CA2          Team  17 (Team 17) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 3, 5, 7, 8, 9, 11, 12
+                    Slots: 1, 3, 8, 17, 20, 25, 29
+       CA2          Team   4 (Team 4) has   4  H-games against teams in T2. Allowed range is [0,3].         0         5
+                    T2: 5, 6, 7, 10, 12, 13, 14, 16
+                    Slots: 5, 8, 14, 15, 17, 23, 24, 30
+       CA2          Team   7 (Team 7) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 0, 1, 6, 9, 10, 12, 17
+                    Slots: 5, 6, 8, 13, 25, 28, 33
+       CA2          Team  11 (Team 11) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 3, 6, 7, 12, 15, 17
+                    Slots: 2, 7, 8, 12, 26, 28
+       CA2          Team   5 (Team 5) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 6, 7, 9, 10, 12
+                    Slots: 4, 8, 12, 18, 23, 25
+       CA2          Team   4 (Team 4) has   3 HA-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 1, 7, 10, 14, 15, 16, 17
+                    Slots: 8, 10, 13, 14, 19, 22, 26, 29
+       CA2          Team   4 (Team 4) has   4 HA-games against teams in T2. Allowed range is [0,1].         0        15
+                    T2: 1, 2, 10, 11, 13, 16
+                    Slots: 15, 17, 18, 21, 22, 28
+       CA2          Team  11 (Team 11) has   3 HA-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 5, 6, 9, 10, 13, 14, 15, 16
+                    Slots: 1, 4, 8, 13, 18, 20, 32, 33
+       CA2          Team   0 (Team 0) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 3, 8, 9, 10, 11, 16, 17
+                    Slots: 0, 5, 12, 19, 21, 22, 25
+       CA2          Team  10 (Team 10) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 6, 7, 12, 13, 14, 15
+                    Slots: 0, 8, 9, 16, 23, 31
+       CA2          Team  17 (Team 17) has   4 HA-games against teams in T2. Allowed range is [0,1].         0        15
+                    T2: 1, 5, 6, 7, 10, 12, 16
+                    Slots: 1, 8, 11, 16, 19, 24, 28
+       CA2          Team   0 (Team 0) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 1, 4, 7, 9, 11, 13, 17
+                    Slots: 2, 16, 17, 18, 26, 27, 31
+       CA2          Team  11 (Team 11) has   3  A-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 2, 5, 7, 8, 9, 12, 14
+                    Slots: 3, 4, 10, 11, 19, 28, 29
+       CA2          Team   3 (Team 3) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 2, 7, 8, 9, 10, 11
+                    Slots: 3, 4, 19, 20, 21, 31, 32
+       CA2          Team  10 (Team 10) has   4  A-games against teams in T2. Allowed range is [0,3].         0         5
+                    T2: 2, 6, 7, 11, 14, 15, 16, 17
+                    Slots: 3, 4, 9, 13, 17, 21, 24, 26
+       CA2          Team  17 (Team 17) has   3 HA-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 1, 3, 5, 6, 10, 11, 13, 14
+                    Slots: 5, 14, 21, 25, 26, 27, 29, 32
+       CA2          Team   5 (Team 5) has   4  H-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 2, 7, 8, 9, 10, 15, 16
+                    Slots: 1, 5, 10, 15, 21, 28, 33
+       CA2          Team   2 (Team 2) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 5, 6, 7, 10, 14, 16
+                    Slots: 0, 1, 3, 5, 7, 23, 30
+       CA2          Team   9 (Team 9) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 0, 2, 4, 5, 6, 10, 16
+                    Slots: 6, 13, 14, 22, 24, 25, 30
+       CA2          Team   9 (Team 9) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 4, 10, 13, 15, 17
+                    Slots: 1, 8, 10, 22, 27, 33
+       CA2          Team   8 (Team 8) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 3, 7, 9, 10, 11, 15, 16
+                    Slots: 2, 4, 6, 10, 13, 20, 22
+       CA2          Team   2 (Team 2) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 1, 3, 5, 12, 13, 15
+                    Slots: 8, 10, 13, 21, 24, 25, 33
+       CA2          Team   4 (Team 4) has   4  A-games against teams in T2. Allowed range is [0,3].         0         5
+                    T2: 0, 2, 6, 7, 8, 11, 14, 15
+                    Slots: 2, 4, 12, 13, 20, 22, 29, 31
+       CA2          Team  13 (Team 13) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 2, 5, 6, 9, 10, 15, 17
+                    Slots: 0, 2, 12, 14, 26, 28, 30
+       CA2          Team   9 (Team 9) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 1, 11, 13, 14, 15, 17
+                    Slots: 10, 15, 20, 25, 26, 30, 31
+       CA2          Team   8 (Team 8) has   3 HA-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 1, 3, 6, 10, 11, 15, 16
+                    Slots: 4, 6, 13, 15, 24, 26, 29, 31
+       CA2          Team   0 (Team 0) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 3, 5, 6, 9, 11, 13, 17
+                    Slots: 2, 7, 9, 14, 17, 28, 31
+       CA2          Team   3 (Team 3) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 5, 6, 7, 11, 13, 17
+                    Slots: 3, 6, 11, 18, 28, 30, 31
+       CA2          Team   9 (Team 9) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 0, 3, 6, 7, 12, 13
+                    Slots: 2, 6, 11, 19, 28, 30
+       CA2          Team   0 (Team 0) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 2, 4, 7, 12, 14, 16, 17
+                    Slots: 1, 2, 14, 19, 21, 22, 26
+       CA2          Team  10 (Team 10) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 1, 2, 3, 7, 9, 13, 15
+                    Slots: 3, 4, 8, 10, 11, 22, 29
+       CA2          Team  10 (Team 10) has   3  A-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 2, 4, 6, 7, 8, 14
+                    Slots: 4, 6, 11, 17, 18, 26
+       CA2          Team   2 (Team 2) has   4  H-games against teams in T2. Allowed range is [0,3].         0         5
+                    T2: 3, 5, 6, 9, 10, 11, 14, 17
+                    Slots: 4, 6, 18, 20, 24, 25, 31, 32
+       CA2          Team  12 (Team 12) has   4 HA-games against teams in T2. Allowed range is [0,1].         0        15
+                    T2: 1, 3, 9, 14, 15, 16
+                    Slots: 3, 8, 19, 24, 26, 28
+       CA2          Team   0 (Team 0) has   4 HA-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 2, 4, 5, 7, 11, 12, 14, 16
+                    Slots: 0, 5, 8, 13, 15, 18, 19, 23
+       CA2          Team  10 (Team 10) has   3 HA-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 1, 4, 6, 7, 8, 9, 12, 13
+                    Slots: 5, 7, 10, 11, 17, 18, 25, 27
+       CA2          Team  17 (Team 17) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 2, 3, 5, 8, 10, 11, 15
+                    Slots: 3, 9, 14, 16, 17, 19, 27
+       CA2          Team   5 (Team 5) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 4, 7, 10, 11, 16, 17
+                    Slots: 0, 6, 13, 24, 25, 27, 31
+       CA2          Team  16 (Team 16) has   3 HA-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 2, 4, 9, 11, 13, 15, 17
+                    Slots: 6, 8, 9, 10, 13, 15, 21, 30
+       CA2          Team   2 (Team 2) has   4 HA-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 0, 6, 8, 9, 10, 13, 14, 17
+                    Slots: 0, 1, 8, 9, 10, 13, 15, 23
+       CA2          Team  15 (Team 15) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 2, 3, 8, 10, 13, 14
+                    Slots: 5, 23, 24, 25, 28, 29
+       CA2          Team   1 (Team 1) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 3, 8, 10, 11, 13, 16
+                    Slots: 1, 5, 7, 12, 19, 31
+       CA2          Team   4 (Team 4) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 1, 2, 5, 7, 8, 10, 11
+                    Slots: 2, 10, 23, 24, 25, 26, 33
+       CA2          Team   2 (Team 2) has   5 HA-games against teams in T2. Allowed range is [0,1].         0        20
+                    T2: 0, 4, 9, 12, 15, 16, 17
+                    Slots: 0, 7, 12, 16, 19, 21, 27
+       CA2          Team  17 (Team 17) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 2, 8, 9, 11, 12, 13
+                    Slots: 3, 9, 12, 22, 25, 29
+       CA2          Team   4 (Team 4) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 3, 9, 10, 11, 12, 16
+                    Slots: 1, 5, 6, 12, 14, 21, 32
+       CA2          Team  11 (Team 11) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 2, 4, 7, 14, 16, 17
+                    Slots: 10, 16, 18, 30, 31, 33
+       CA2          Team  17 (Team 17) has   5 HA-games against teams in T2. Allowed range is [0,2].         0        15
+                    T2: 0, 5, 6, 9, 12, 13, 14, 15
+                    Slots: 0, 2, 7, 8, 14, 22, 25, 27
+       CA2          Team   4 (Team 4) has   4 HA-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 1, 5, 6, 9, 10, 11, 12, 13
+                    Slots: 0, 4, 6, 11, 17, 19, 23, 29
+       CA2          Team  15 (Team 15) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 1, 6, 7, 9, 11, 14, 16
+                    Slots: 5, 6, 11, 19, 24, 28, 31
+       CA2          Team   3 (Team 3) has   3 HA-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 1, 2, 7, 8, 11, 12, 16, 17
+                    Slots: 13, 14, 15, 16, 17, 26, 27, 31
+       CA2          Team  12 (Team 12) has   3  A-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 2, 4, 8, 13, 14, 15
+                    Slots: 0, 2, 4, 8, 10, 15, 24
+       CA2          Team  16 (Team 16) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 2, 3, 4, 5, 6, 14, 17
+                    Slots: 8, 11, 13, 17, 23, 29, 32
+       CA2          Team  16 (Team 16) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 1, 2, 6, 10, 11, 14
+                    Slots: 1, 3, 12, 17, 28, 31
+       CA2          Team   5 (Team 5) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 0, 8, 9, 10, 11, 17
+                    Slots: 2, 4, 10, 26, 27, 33
+       CA2          Team   3 (Team 3) has   3  H-games against teams in T2. Allowed range is [0,2].         0         5
+                    T2: 1, 2, 7, 13, 15, 16, 17
+                    Slots: 8, 15, 17, 20, 26, 32, 33
+       CA2          Team   6 (Team 6) has   5 HA-games against teams in T2. Allowed range is [0,2].         0        15
+                    T2: 2, 4, 5, 7, 8, 10, 14, 15
+                    Slots: 15, 17, 19, 21, 22, 25, 30, 33
+       CA2          Team   9 (Team 9) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 3, 4, 5, 8, 11, 13, 14
+                    Slots: 1, 4, 16, 23, 24, 30, 31
+       CA2          Team  17 (Team 17) has   4 HA-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 2, 6, 7, 9, 11, 12, 14, 15
+                    Slots: 2, 8, 12, 18, 19, 20, 21, 32
+       CA2          Team  17 (Team 17) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 1, 2, 5, 6, 9, 10
+                    Slots: 0, 2, 7, 11, 19, 21
+       CA2          Team  16 (Team 16) has   2 HA-games against teams in T2. Allowed range is [0,1].         0         5
+                    T2: 1, 2, 6, 10, 12, 13, 15
+                    Slots: 4, 5, 9, 13, 19, 25, 30
+       CA2          Team  17 (Team 17) has   4 HA-games against teams in T2. Allowed range is [0,2].         0        10
+                    T2: 0, 4, 5, 6, 8, 9, 10, 11
+                    Slots: 2, 4, 6, 16, 17, 31, 32, 33
+       CA2          Team  12 (Team 12) has   3 HA-games against teams in T2. Allowed range is [0,1].         0        10
+                    T2: 0, 5, 8, 10, 11, 13, 16
+                    Slots: 1, 3, 13, 14, 16, 26, 31
+       CA2          Team   9 (Team 9) has   4 HA-games against teams in T2. Allowed range is [0,1].         0        15
+                    T2: 2, 5, 10, 11, 15, 16, 17
+                    Slots: 0, 3, 7, 16, 30, 32, 33
+       SE1          Team 0 and team 4 meet each other in slot 14 and 24. Min distance is 10         0        10
+       SE1          Team 0 and team 9 meet each other in slot 8 and 18. Min distance is 10         0        20
+       SE1          Team 1 and team 6 meet each other in slot 10 and 18. Min distance is 10         0        50
+       SE1          Team 2 and team 12 meet each other in slot 15 and 22. Min distance is 10         0        90
+       SE1          Team 4 and team 6 meet each other in slot 9 and 19. Min distance is 10         0       100
+       SE1          Team 4 and team 16 meet each other in slot 13 and 18. Min distance is 10         0       160
+       SE1          Team 5 and team 10 meet each other in slot 13 and 23. Min distance is 10         0       170
+       SE1          Team 7 and team 9 meet each other in slot 14 and 23. Min distance is 10         0       190
+       SE1          Team 7 and team 10 meet each other in slot 11 and 19. Min distance is 10         0       220
+       SE1          Team 10 and team 15 meet each other in slot 16 and 26. Min distance is 10         0       230
+       SE1          Team 11 and team 15 meet each other in slot 13 and 21. Min distance is 10         0       260
+       -------------------------------------------------------------------
+       Objective:             0                   906             
+       -------------------------------------------------------------------

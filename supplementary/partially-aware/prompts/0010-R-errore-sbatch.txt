@@ -1,0 +1,26 @@
+submit with:  sbatch /home/<user>/programmazione/itc2021-llm/experiments/2026-10-26-cluster-1/soft-lns-frac25-600/slurm.sbatch
+Traceback (most recent call last):
+  File "/home/<user>/programmazione/itc2021-llm/tools/campaign.py", line 296, in <module>
+    main()
+  File "/home/<user>/programmazione/itc2021-llm/tools/campaign.py", line 292, in main
+    {"submit": submit, "status": status, "retry": retry, "collect": collect}[a.cmd](a)
+  File "/home/<user>/programmazione/itc2021-llm/tools/campaign.py", line 192, in submit
+    out = subprocess.run(["sbatch", "--parsable", os.path.join(exp_dir, "slurm.sbatch")], check=True,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/miniconda3/lib/python3.12/subprocess.py", line 573, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['sbatch', '--parsable', '/home/<user>/programmazione/itc2021-llm/experiments/2026-10-26-cluster-1/soft-lns-frac25-600/slurm.sbatch']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/home/<user>/programmazione/itc2021-llm/tools/campaign.py", line 296, in <module>
+    main()
+  File "/home/<user>/programmazione/itc2021-llm/tools/campaign.py", line 292, in main
+    {"submit": submit, "status": status, "retry": retry, "collect": collect}[a.cmd](a)
+  File "/home/<user>/programmazione/itc2021-llm/tools/campaign.py", line 242, in collect
+    for exp_dir in experiments(a.dir):
+                   ^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/programmazione/itc2021-llm/tools/campaign.py", line 105, in experiments
+    return [os.path.join(d, e["name"]) for e in bench.load_json(os.path.join(d, "campaign.json"))["experiments"]]
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/programmazione/itc2021-llm/tools/bench.py", line 101, in load_json
+    with open(path) as f:
+         ^^^^^^^^^^

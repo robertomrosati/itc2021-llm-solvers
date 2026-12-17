@@ -1,0 +1,46 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA1          Team   1 (Team 1) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 0, 1, 7, 30
+       CA1          Team  15 (Team 15) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 7, 25, 29, 31
+       CA1          Team  10 (Team 10) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 23
+       CA1          Team   5 (Team 5) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 16, 27, 29, 30
+       CA1          Team  13 (Team 13) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 1, 18, 19, 26
+       CA1          Team  17 (Team 17) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 3, 10, 20, 27, 33
+       CA1          Team   9 (Team 9) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 5, 17, 25
+       CA1          Team   2 (Team 2) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 8, 25, 33
+       CA1          Team  15 (Team 15) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 11, 12, 28
+       CA1          Team  10 (Team 10) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 12, 15, 25, 27
+       CA1          Team  13 (Team 13) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 31, 33
+       CA1          Team  16 (Team 16) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 4, 8, 24
+       CA1          Team  17 (Team 17) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 2, 3, 7, 14, 17
+       CA1          Team  13 (Team 13) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 2, 6, 11, 18
+       CA1          Team   7 (Team 7) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 9, 19, 21
+       CA1          Team  12 (Team 12) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 8
+       CA1          Team   3 (Team 3) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 16
+       CA1          Team   0 (Team 0) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 10, 16, 18, 28
+       CA1          Team  11 (Team 11) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 20
+       BR2          Total number of breaks in is 32. Must be smaller than 16.         0       160
+       -------------------------------------------------------------------
+       Objective:             0                   183             
+       -------------------------------------------------------------------

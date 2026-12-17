@@ -1,0 +1,137 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA1          Team   7 (Team 7) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 10, 14, 19, 28
+       CA1          Team   9 (Team 9) has   3  A-games in S. Allowed range is [0,2].         0         1
+                    Slots: 1, 2, 8, 13, 23, 24
+       CA1          Team   1 (Team 1) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 24, 28
+       CA1          Team  10 (Team 10) has   1  A-games in S. Allowed range is [0,0].         0         1
+                    Slots: 22
+       CA1          Team  15 (Team 15) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 11, 12, 16, 19, 26
+       CA1          Team  11 (Team 11) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 6, 15, 21, 23, 24
+       CA1          Team   3 (Team 3) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 0, 3, 12, 14, 19
+       CA1          Team  10 (Team 10) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 6, 10, 16, 22
+       CA1          Team  13 (Team 13) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 10, 26
+       CA1          Team   2 (Team 2) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 4, 7, 9
+       CA1          Team   3 (Team 3) has   4  H-games in S. Allowed range is [0,2].         0         2
+                    Slots: 1, 9, 13, 14, 22, 25
+       CA1          Team   7 (Team 7) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 0, 19, 25, 26
+       CA1          Team   8 (Team 8) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 0, 8, 10, 16
+       CA3          Team  11 has   3  H-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 26, 27, 28, 29
+       CA3          Team   5 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 3, 4, 5, 6
+       CA3          Team   5 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 5, 6, 7, 8
+       CA3          Team   5 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        15
+                    Slots: 21, 22, 23, 24
+       CA3          Team   0 has   4 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 0, 1, 2, 3
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        15
+                    Slots: 1, 2, 3, 4
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        20
+                    Slots: 2, 3, 4, 5
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        25
+                    Slots: 15, 16, 17, 18
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        30
+                    Slots: 16, 17, 18, 19
+       CA3          Team   9 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 2, 3, 4, 5
+       CA3          Team  15 has   3  H-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 18, 19, 20, 21
+       CA3          Team  15 has   3  H-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 9, 10, 11, 12
+       CA3          Team   5 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 9, 10, 11, 12
+       CA3          Team   5 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 10, 11, 12, 13
+       CA3          Team   3 has   3  A-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 18, 19, 20, 21
+       CA3          Team   1 has   3  A-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 11, 12, 13, 14
+       CA3          Team   0 has   3  H-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 18, 19, 20, 21
+       CA3          Team   4 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 25, 26, 27, 28
+       CA3          Team   4 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 26, 27, 28, 29
+       CA3          Team   4 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 4, 5, 6, 7
+       CA3          Team   4 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 22, 23, 24, 25
+       CA3          Team   7 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 0, 1, 2, 3
+       CA3          Team   7 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 23, 24, 25, 26
+       CA3          Team   6 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 0, 1, 2, 3
+       CA3          Team   6 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 10, 11, 12, 13
+       CA3          Team   6 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        15
+                    Slots: 20, 21, 22, 23
+       CA3          Team   6 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        20
+                    Slots: 21, 22, 23, 24
+       CA3          Team   8 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 26, 27, 28, 29
+       CA3          Team  10 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 25, 26, 27, 28
+       CA3          Team   9 has   3  H-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 14, 15, 16, 17
+       CA3          Team  10 has   3  H-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 18, 19, 20, 21
+       CA3          Team  11 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 23, 24, 25, 26
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 0, 1, 2, 3
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 6, 7, 8, 9
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        15
+                    Slots: 8, 9, 10, 11
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        20
+                    Slots: 17, 18, 19, 20
+       CA3          Team   0 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        25
+                    Slots: 19, 20, 21, 22
+       CA3          Team   7 has   3  A-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 25, 26, 27, 28
+       CA3          Team  11 has   3  A-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 15, 16, 17, 18
+       CA3          Team  13 has   3  H-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 9, 10, 11, 12
+       CA3          Team  13 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 13, 14, 15, 16
+       CA3          Team  13 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 24, 25, 26, 27
+       CA3          Team  13 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        15
+                    Slots: 25, 26, 27, 28
+       CA3          Team  15 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 5, 6, 7, 8
+       CA3          Team  15 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 17, 18, 19, 20
+       CA3          Team  15 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        15
+                    Slots: 25, 26, 27, 28
+       CA3          Team  15 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        20
+                    Slots: 26, 27, 28, 29
+       CA3          Team   3 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 9, 10, 11, 12
+       CA3          Team   3 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 10, 11, 12, 13
+       CA3          Team  15 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 0, 1, 2, 3
+       CA3          Team  15 has   3 HA-games in  4 slots. Allowed range is [0,2].         0         5
+                    Slots: 4, 5, 6, 7
+       CA3          Team  15 has   3 HA-games in  4 slots. Allowed range is [0,2].         0        10
+                    Slots: 26, 27, 28, 29
+       -------------------------------------------------------------------
+       Objective:             0                   283             
+       -------------------------------------------------------------------

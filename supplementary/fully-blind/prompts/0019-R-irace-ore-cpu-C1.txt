@@ -1,0 +1,3 @@
+Ok, per il futuro annota: irace nel cluster c'è e funziona, si può usare. 
+
+Altra domanda: quante ore-CPU per istanza pensi di usare nei run C1? (o comunque in quelli che dovrebbero dare i risultati "da gara")?

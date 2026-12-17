@@ -1,0 +1,16 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA1          Team   0 (Team 0) has   1  A-games in S. Allowed range is [0,0].         0         1
+                    Slots: 4
+       CA1          Team  15 (Team 15) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 2, 21, 27, 37
+       CA1          Team   0 (Team 0) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 12
+       CA1          Team   0 (Team 0) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 28
+       BR2          Total number of breaks in is 24. Must be smaller than 18.         0        60
+       -------------------------------------------------------------------
+       Objective:             0                   64              
+       -------------------------------------------------------------------

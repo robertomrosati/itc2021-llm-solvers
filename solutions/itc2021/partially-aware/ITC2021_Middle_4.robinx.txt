@@ -1,0 +1,21 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       GA1          Total of 1 scheduled games from {(0,10), (2,16), (5,13), (14,8)}. Allowed range [2,4].         0         1
+Time slots: 22
+       GA1          Total of 1 scheduled games from {(5,14), (12,1), (17,12)}. Allowed range [2,3].         0         1
+Time slots: 27
+       GA1          Total of 0 scheduled games from {(17,15)}. Allowed range [1,1].         0         1
+Time slots: 26
+       GA1          Total of 0 scheduled games from {(13,6)}. Allowed range [1,1].         0         1
+Time slots: 12
+       GA1          Total of 0 scheduled games from {(1,6), (10,14)}. Allowed range [1,2].         0         1
+Time slots: 8
+       GA1          Total of 0 scheduled games from {(8,10)}. Allowed range [1,1].         0         1
+Time slots: 29
+       GA1          Total of 0 scheduled games from {(7,12), (11,13), (13,9)}. Allowed range [2,3].         0         2
+Time slots: 20
+       -------------------------------------------------------------------
+       Objective:             0                   8               
+       -------------------------------------------------------------------

@@ -1,0 +1,65 @@
+RobinX Validator 2.0
+GNU General Public License v3.0.
+See the README for more details or type '-h' for more help.
+
+       CA1          Team   1 (Team 1) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 0, 1, 7, 30
+       CA1          Team   5 (Team 5) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 16, 27, 29, 30
+       CA1          Team  13 (Team 13) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 1, 18, 19, 26
+       CA1          Team  17 (Team 17) has   3  A-games in S. Allowed range is [0,1].         0         2
+                    Slots: 3, 10, 20, 27, 33
+       CA1          Team   9 (Team 9) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 5, 17, 25
+       CA1          Team  15 (Team 15) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 11, 12, 28
+       CA1          Team  10 (Team 10) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 12, 15, 25, 27
+       CA1          Team  13 (Team 13) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 31, 33
+       CA1          Team  17 (Team 17) has   2  A-games in S. Allowed range is [0,1].         0         1
+                    Slots: 3, 12, 23
+       CA1          Team  16 (Team 16) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 4, 8, 24
+       CA1          Team  17 (Team 17) has   2  H-games in S. Allowed range is [0,1].         0         1
+                    Slots: 2, 3, 7, 14, 17
+       CA1          Team  13 (Team 13) has   3  H-games in S. Allowed range is [0,1].         0         2
+                    Slots: 2, 6, 11, 18
+       CA1          Team  12 (Team 12) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 8
+       CA1          Team   3 (Team 3) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 16
+       CA1          Team  11 (Team 11) has   1  H-games in S. Allowed range is [0,0].         0         1
+                    Slots: 20
+       CA4          There are 2 teams playing H in slot 32. Allowed range is [0,1].         0         5
+                    Teams1: 4, 12
+                    Teams2: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,2].         0         5
+                    Teams1: 0, 2, 3, 4, 9, 16
+                    Teams2: 0, 2, 3, 4, 9, 16
+                    Slots: 0, 21, 22, 24, 25, 31
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,2].         0         5
+                    Teams1: 6, 7, 10, 11, 16, 17
+                    Teams2: 6, 7, 10, 11, 16, 17
+                    Slots: 0, 1, 2, 4, 6, 7
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 1, 3, 4, 6, 10, 11
+                    Teams2: 1, 3, 4, 6, 10, 11
+                    Slots: 1, 4, 5, 8, 12, 33
+       CA4          There are 2 teams playing H in given slots. Allowed range is [0,1].         0         5
+                    Teams1: 4, 6, 11, 15
+                    Teams2: 4, 6, 11, 15
+                    Slots: 4, 5, 11, 14
+       CA4          There are 4 teams playing H in given slots. Allowed range is [0,2].         0        10
+                    Teams1: 1, 2, 3, 6, 13, 16
+                    Teams2: 1, 2, 3, 6, 13, 16
+                    Slots: 4, 7, 12, 21, 24, 25
+       CA4          There are 3 teams playing H in given slots. Allowed range is [0,2].         0         5
+                    Teams1: 2, 3, 4, 6, 11, 15
+                    Teams2: 2, 3, 4, 6, 11, 15
+                    Slots: 18, 21, 25, 26, 27, 29
+       BR2          Total number of breaks in is 50. Must be smaller than 16.         0       340
+       -------------------------------------------------------------------
+       Objective:             0                   404             
+       -------------------------------------------------------------------
